@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, source data, or symbolic verification suite, please cite the accompanying manuscript."
+type: software
+title: "Limits and guarantees for logical quantum certification from syndrome data"
+authors:
+  - family-names: "Nguyen"
+    given-names: "Minh Tuan"
+    affiliation: "Department of Information Security, Faculty of Information Technology, Posts and Telecommunications Institute of Technology, Ho Chi Minh City, Viet Nam"
+version: "1.0.0-companion"
+date-released: "2026-12-03"
+license: "MIT"
+keywords:
+  - quantum error correction
+  - fault-tolerant quantum computing
+  - quantum certification
+  - coherent errors
+  - empirical-bernstein
+  - anytime-valid inference
+  - superconducting qubits

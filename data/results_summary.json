@@ -1,0 +1,245 @@
+{
+  "manuscript_title": "Limits and guarantees for logical quantum certification from syndrome data",
+  "maintainer": "Nguyen Minh Tuan",
+  "supplementary_pdf": "docs/Supplementary_Information.pdf",
+  "software_environment_note": {
+    "ldpc": "2.4.1",
+    "stim": "1.16.0",
+    "pymatching": "2.4.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "qiskit_sim": "2.5.2",
+    "qiskit_ibm_runtime": "0.50.0",
+    "quantum_inspire": "4.2.0",
+    "qiskit_quantuminspire": "0.18.2"
+  },
+  "table1_css_coefficients": [
+    {
+      "code": "Repetition-3",
+      "N_d": 1,
+      "K_symbolic": "4/3",
+      "K_0_plus": 1.333333,
+      "K_1": 1.333333
+    },
+    {
+      "code": "Repetition-5",
+      "N_d": 1,
+      "K_symbolic": "18/5",
+      "K_0_plus": 3.6,
+      "K_1": 3.6
+    },
+    {
+      "code": "Steane-[[7,1,3]]",
+      "N_d": 7,
+      "K_symbolic": "28/9",
+      "K_0_plus": 3.111111,
+      "K_1": 3.111111
+    },
+    {
+      "code": "Shor-[[9,1,3]]",
+      "N_d": 3,
+      "K_symbolic": "4",
+      "K_0_plus": 4.0,
+      "K_1": 4.0
+    },
+    {
+      "code": "RotatedSurface-[[9,1,3]]",
+      "N_d": 8,
+      "K_symbolic": "64*(kappa**2 + 1)/(8*kappa**2 + 17)",
+      "K_0_plus": 3.764706,
+      "K_1": 5.12
+    },
+    {
+      "code": "RotatedSurface-[[25,1,5]]",
+      "N_d": 52,
+      "K_symbolic": "6084*(8*kappa**16 + 24*kappa**14 + 44*kappa**12 + 61*kappa**10 + 61*kappa**8 + 48*kappa**6 + 28*kappa**4 + 11*kappa**2 + 3)/(260*kappa**16 + 1104*kappa**14 + 2513*kappa**12 + 4220*kappa**10 + 5010*kappa**8 + 4475*kappa**6 + 3036*kappa**4 + 1309*kappa**2 + 429)",
+      "K_0_plus": 42.545455,
+      "K_1": 78.376812
+    }
+  ],
+  "steane_coherent_singularity": {
+    "p_star_exact": "0.1464466094067262378",
+    "p_star_float": 0.1464466
+  },
+  "finite_sample_design_surface9_p015_N300": {
+    "W_cr": 3.3433,
+    "W_proxy": 2.2845,
+    "radius_proxy_cr": 0.6001,
+    "radius_proxy_socp": 0.5229,
+    "hoeffding_radius": 0.3843,
+    "surface_2d_all_6_cells_no_false_cert": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "exact_five_qutrit_model": {
+    "hilbert_dim": 243,
+    "all_perturbation_bounds_satisfied": true,
+    "passive_bias_p_leak_004": 0.0169,
+    "postselection_bias_p_leak_004": 0.0515,
+    "symmetric_frame_bias_p_leak_004": 0.00351
+  },
+  "sequential_comparison": {
+    "trajectories_per_regime": 500,
+    "shots_per_trajectory": 4000,
+    "stationary_false_alarms_eprocess": 0,
+    "stationary_false_alarms_calibrated_window": 0,
+    "stationary_false_alarms_uncalibrated_window": 393
+  },
+  "component_ablation_surface9": [
+    {
+      "config_id": "0_Full_Architecture",
+      "no_false_cert_fraction": 0.998,
+      "ci95": [
+        0.98891,
+        0.99995
+      ],
+      "pre_change_half_width": 0.2279,
+      "endpoint_half_width": 0.1605
+    },
+    {
+      "config_id": "1_No_ParityGauge",
+      "no_false_cert_fraction": 0.782,
+      "ci95": [
+        0.74319,
+        0.81743
+      ],
+      "pre_change_half_width": 0.4309,
+      "endpoint_half_width": 0.3483
+    },
+    {
+      "config_id": "2_No_SOCP_TailPareto",
+      "no_false_cert_fraction": 0.996,
+      "ci95": [
+        0.98563,
+        0.99952
+      ],
+      "pre_change_half_width": 0.2361,
+      "endpoint_half_width": 0.1621
+    },
+    {
+      "config_id": "3_No_CalibEnvelope_bcal",
+      "no_false_cert_fraction": 0.63,
+      "ci95": [
+        0.58601,
+        0.67244
+      ],
+      "pre_change_half_width": 0.1571,
+      "endpoint_half_width": 0.09
+    },
+    {
+      "config_id": "4_No_VirtualSymFrame",
+      "no_false_cert_fraction": 0.606,
+      "ci95": [
+        0.56165,
+        0.64909
+      ],
+      "pre_change_half_width": 0.2314,
+      "endpoint_half_width": 0.1714
+    },
+    {
+      "config_id": "5_No_Supermartingale",
+      "no_false_cert_fraction": 0.892,
+      "ci95": [
+        0.86144,
+        0.91782
+      ],
+      "pre_change_half_width": 0.1928,
+      "endpoint_half_width": 0.1805
+    },
+    {
+      "config_id": "6_No_ChannelB_DriftMonitor",
+      "no_false_cert_fraction": 0.586,
+      "ci95": [
+        0.54142,
+        0.62955
+      ],
+      "pre_change_half_width": 0.2279,
+      "endpoint_half_width": 0.1194
+    }
+  ],
+  "ibm_calibrated_simulations": {
+    "hardware_executed": false,
+    "backends": [
+      "fake_fez",
+      "fake_torino",
+      "fake_sherbrooke"
+    ],
+    "total_configurations": 15,
+    "observed_false_certificates": 0,
+    "faketorino_tail_certify_rate": 0.0,
+    "faketorino_tail_uncapped_mean_radius": 0.6875
+  },
+  "tuna17_hardware_tests": {
+    "hardware_executed": true,
+    "platform": "QuTech Quantum Inspire 2.0",
+    "backend": "Tuna-17",
+    "num_qubits": 17,
+    "total_recorded_shots": 107520,
+    "selected_condition_shots": 86016,
+    "control_shots": 16384,
+    "scout_shots": 5120,
+    "batch_job_ids": {
+      "sweet_spot_s0": [
+        "972279",
+        "972284",
+        "972286",
+        "972291"
+      ],
+      "sweet_spot_s1": [
+        "972296",
+        "972298",
+        "972304",
+        "972310"
+      ],
+      "off_sweet_spot_s0": [
+        "972315",
+        "972320"
+      ]
+    },
+    "cleaner_region_qubits": [
+      2,
+      0,
+      4,
+      1,
+      8
+    ],
+    "degraded_region_qubits": [
+      5,
+      3,
+      9,
+      6,
+      12
+    ],
+    "all_selected_conditions": {
+      "total": 26,
+      "covered_intervals": 22,
+      "abstained": 4,
+      "uncovered_intervals": 0
+    },
+    "frame_test_cleaner": {
+      "d3_gap": 0.3068,
+      "d3_se": 0.0266,
+      "d3_ratio": 11.52,
+      "d5_gap": 0.0615,
+      "d5_se": 0.0269,
+      "d5_ratio": 2.28
+    },
+    "logical_rotation_control_phi_012": {
+      "d3_syndrome_tv": 0.0334,
+      "d3_gauge_shift": 0.2677,
+      "d5_syndrome_tv": 0.0312,
+      "d5_gauge_shift": 0.2118
+    },
+    "cross_region_replay": {
+      "join_position": 1024,
+      "alarm_shot": 1699,
+      "delay_after_join": 675,
+      "within_region_control_alarms": 0
+    }
+  }
+}

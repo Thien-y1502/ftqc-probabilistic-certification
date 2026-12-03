@@ -1,0 +1,9 @@
+category,conditions,recorded_shots,cal_shots_per_cond,eval_shots_per_cond,covered_intervals,abstained,uncovered_intervals
+"Sweet-Spot, d_X = 3",8,32768,1365,2731,8,0,0
+"Sweet-Spot, d_X = 5",8,32768,1365,2731,8,0,0
+"Off-Sweet-Spot, d_X = 3",5,10240,682,1366,5,0,0
+"Off-Sweet-Spot, d_X = 5",5,10240,682,1366,1,4,0
+All selected conditions,26,86016,,,22,4,0
+Frame and logical-rotation controls (excluded from 26-condition count),4,16384,1365,2731,,,
+"Independent full-chip scout (5 circuits x 1,024 shots)",5,5120,,,,,
+Total recorded hardware acquisition,35,107520,,,,,
